@@ -59,6 +59,20 @@ void Error_Handler(void);
 /* Private defines -----------------------------------------------------------*/
 #define LED_Pin GPIO_PIN_13
 #define LED_GPIO_Port GPIOC
+#define MARIA1_Pin GPIO_PIN_0
+#define MARIA1_GPIO_Port GPIOA
+#define MARIA2_Pin GPIO_PIN_1
+#define MARIA2_GPIO_Port GPIOA
+#define MARIA3_Pin GPIO_PIN_2
+#define MARIA3_GPIO_Port GPIOA
+#define MARIA4_Pin GPIO_PIN_3
+#define MARIA4_GPIO_Port GPIOA
+#define MARIA5_Pin GPIO_PIN_4
+#define MARIA5_GPIO_Port GPIOA
+#define MARIA6_Pin GPIO_PIN_5
+#define MARIA6_GPIO_Port GPIOA
+#define MARIA7_Pin GPIO_PIN_6
+#define MARIA7_GPIO_Port GPIOA
 
 /* USER CODE BEGIN Private defines */
 
